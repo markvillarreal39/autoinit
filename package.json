@@ -1,0 +1,10 @@
+{
+  "name": "autoinit",
+  "version": "1.0.0",
+  "description": "Simple CLI tool to initialize GitHub repos automatically.",
+  "main": "bin/autoinit.js",
+  "bin": { "autoinit": "./bin/autoinit.js" },
+  "scripts": { "start": "node bin/autoinit.js" },
+  "dependencies": { "axios": "^1.6.2", "inquirer": "^9.2.0" },
+  "license": "MIT"
+}
